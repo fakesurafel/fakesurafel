@@ -41,7 +41,7 @@ I'm a first-year university student building a strong foundation in computer sci
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coding-studio.svg?v=1" alt="Animated coding workspace: learn, build, and grow" width="100%" />
+<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coding-rain-studio.svg?v=1" alt="Animated coding workspace: learn, build, and grow" width="100%" />
 
 <p>Follow what I build and explore my real contribution history.</p>
 
