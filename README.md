@@ -1,11 +1,11 @@
 <div align="center">
 
-# Hi, I'm Surafel <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" />
+<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coder-banner.svg" alt="Surafel — Build, Learn, Create" width="100%" />
 
 ### First-Year University Student · Software Developer · Lifelong Learner
 
 <a href="mailto:fakesurafel@gmail.com">
-  <img src="https://img.shields.io/badge/Email-fakesurafel@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-fakesurafel%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://instagram.com/surafel_as">
   <img src="https://img.shields.io/badge/Instagram-%40surafel_as-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
@@ -29,11 +29,11 @@ I'm a first-year university student building a strong foundation in computer sci
 
 ### Languages & Web
 
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css" alt="Python, JavaScript, HTML, and CSS" />
 
 ### Tools & Workflow
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="Visual Studio Code, Git, and GitHub" />
 
 </div>
 
@@ -41,14 +41,12 @@ I'm a first-year university student building a strong foundation in computer sci
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakesurafel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakesurafel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
-</div>
+<br />
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=fakesurafel&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=fakesurafel&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
@@ -68,8 +66,6 @@ I'm always open to learning opportunities, collaboration, and discussions about 
 - 💻 **GitHub:** [@fakesurafel](https://github.com/fakesurafel)
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=fakesurafel&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views" />
 
 **Thanks for visiting my profile!** ⭐
 
