@@ -41,7 +41,9 @@ I'm a first-year university student building a strong foundation in computer sci
 
 <div align="center">
 
-<p>Explore my projects and contribution history.</p>
+<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coding-session.svg?v=1" alt="Animated coding workspace: learn, build, and grow" width="100%" />
+
+<p>Follow what I build and explore my real contribution history.</p>
 
 <a href="https://github.com/fakesurafel?tab=repositories">
   <img src="https://img.shields.io/badge/Explore-My_Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
@@ -49,11 +51,6 @@ I'm a first-year university student building a strong foundation in computer sci
 <a href="https://github.com/users/fakesurafel/contributions">
   <img src="https://img.shields.io/badge/View-Contribution_History-161b22?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history" />
 </a>
-
-<br />
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" width="70%" />
 
 </div>
 
