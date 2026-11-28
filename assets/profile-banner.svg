@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Surafel — Build, Learn, Create</title>
+  <desc id="desc">A dark, futuristic coding-themed banner with a glowing terminal and abstract circuit patterns.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a" />
+      <stop offset="0.55" stop-color="#101b35" />
+      <stop offset="1" stop-color="#17102f" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3be8d4" />
+      <stop offset="1" stop-color="#8b6cff" />
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop offset="0" stop-color="#5945c9" stop-opacity=".32" />
+      <stop offset="1" stop-color="#5945c9" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9db2e8" stroke-opacity=".055" stroke-width="1" />
+      <circle cx="0" cy="0" r="1.3" fill="#78e8e1" fill-opacity=".24" />
+    </pattern>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)" />
+  <rect width="1200" height="360" rx="24" fill="url(#grid)" />
+  <ellipse cx="900" cy="170" rx="390" ry="260" fill="url(#haze)" />
+  <path d="M0 294C190 245 269 351 470 294S774 231 950 292s190 27 250-4" fill="none" stroke="url(#glow)" stroke-opacity=".16" stroke-width="2" />
+  <g fill="none" stroke="url(#glow)" stroke-opacity=".35" stroke-width="1.5">
+    <path d="M870 0v48h44v30h58" /><path d="M1100 0v62h-44v25h-54" />
+    <path d="M1200 126h-58v36h-35" /><path d="M1200 275h-77v-35h-42" />
+    <path d="M736 360v-51h56v-26h48" /><path d="M1005 360v-54h-36v-28h-42" />
+  </g>
+  <g fill="#53e6dc" opacity=".8" filter="url(#soft-glow)">
+    <circle cx="972" cy="78" r="3" /><circle cx="1002" cy="87" r="3" />
+    <circle cx="1107" cy="162" r="3" /><circle cx="1081" cy="275" r="3" />
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="88" y="104" fill="#62e7dc" font-size="15" letter-spacing="4">SOFTWARE DEVELOPMENT</text>
+    <text x="84" y="176" fill="#f2f5ff" font-size="64" font-weight="700" letter-spacing="-2">Surafel</text>
+    <rect x="90" y="201" width="48" height="3" rx="1.5" fill="url(#glow)" />
+    <text x="90" y="246" fill="#c3cce4" font-size="19">Building skills. Creating with code.</text>
+    <text x="90" y="283" fill="#8494b7" font-size="14" letter-spacing="2">BUILD  ·  LEARN  ·  CREATE</text>
+  </g>
+  <g transform="translate(758 91)">
+    <rect x="0" y="0" width="352" height="190" rx="15" fill="#090e1b" fill-opacity=".92" stroke="#a5b8ee" stroke-opacity=".18" />
+    <path d="M0 15a15 15 0 0 1 15-15h322a15 15 0 0 1 15 15v23H0z" fill="#171f35" />
+    <circle cx="22" cy="19" r="4" fill="#ff6b82" /><circle cx="38" cy="19" r="4" fill="#ffc861" /><circle cx="54" cy="19" r="4" fill="#54dfbb" />
+    <text x="80" y="23" fill="#7785a7" font-family="ui-monospace, monospace" font-size="11">~/surafel/dev</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+      <text x="25" y="77" fill="#8190ad">01</text><text x="58" y="77" fill="#c792ea">const</text><text x="111" y="77" fill="#e6edf7"> student = {</text>
+      <text x="25" y="108" fill="#8190ad">02</text><text x="73" y="108" fill="#82aaff">learning</text><text x="143" y="108" fill="#c9d4e8">: </text><text x="159" y="108" fill="#c3e88d">"every day"</text><text x="258" y="108" fill="#c9d4e8">,</text>
+      <text x="25" y="139" fill="#8190ad">03</text><text x="73" y="139" fill="#82aaff">building</text><text x="147" y="139" fill="#c9d4e8">: </text><text x="163" y="139" fill="#c3e88d">"what's next"</text>
+      <text x="25" y="170" fill="#8190ad">04</text><text x="58" y="170" fill="#e6edf7">};</text><rect x="79" y="157" width="2" height="18" fill="#53e6dc" />
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#b6c8f2" stroke-opacity=".12" />
+</svg>
