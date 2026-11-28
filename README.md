@@ -41,12 +41,16 @@ I'm a first-year university student building a strong foundation in computer sci
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakesurafel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fakesurafel&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=bc8cff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=fakesurafel&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakesurafel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" width="49%" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=fakesurafel&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />
 
 </div>
 
