@@ -1,24 +1,76 @@
-# Hi, I'm Surafel 👋
-### 🚀 Grade 12 Self-Taught Developer 
+<div align="center">
 
-I build my projects using **VS Code** and I am passionate about learning software engineering from the ground up.
+# Hi, I'm Surafel <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" />
 
-- 💻 **Main Editor:** Visual Studio Code
-- 🎓 **Education:** Grade 12 Student
-- 🌱 **Currently Learning:** Python, JavaScript, and Web Development
-- 🎯 **Goal:** Building my first 5 full-scale projects this year.
+### First-Year University Student · Software Developer · Lifelong Learner
 
----
+<a href="mailto:fakesurafel@gmail.com">
+  <img src="https://img.shields.io/badge/Email-fakesurafel@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://instagram.com/surafel_as">
+  <img src="https://img.shields.io/badge/Instagram-%40surafel_as-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
 
-### 🛠 My Coding Toolbox
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+</div>
 
----
+## About Me
 
-### 📬 Let's Connect
-[Instagram] (surafel_as)
-[E-MAIL] (surafel:fakesurafel@gmail.com)
+I'm a first-year university student building a strong foundation in computer science and software engineering. I enjoy turning ideas into practical projects, learning by doing, and continuously improving my understanding of modern technologies.
+
+- 🎓 **Education:** First-year university student
+- 💻 **Focus:** Software development and web technologies
+- 🌱 **Currently learning:** Python, JavaScript, HTML, CSS, and data structures
+- 🎯 **Goals:** Build meaningful projects, strengthen core programming skills, and contribute to open-source
+- 🧰 **Daily editor:** Visual Studio Code
+
+## Tech Stack
+
+<div align="center">
+
+### Languages & Web
+
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+
+### Tools & Workflow
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+
+</div>
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakesurafel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=fakesurafel&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+## What I'm Working Toward
+
+- Strengthening problem-solving and algorithmic thinking
+- Building complete, user-friendly applications
+- Learning industry-standard development tools and workflows
+- Collaborating with developers and contributing to open-source projects
+
+## Let's Connect
+
+I'm always open to learning opportunities, collaboration, and discussions about software development.
+
+- 📧 **Email:** [fakesurafel@gmail.com](mailto:fakesurafel@gmail.com)
+- 📸 **Instagram:** [@surafel_as](https://instagram.com/surafel_as)
+- 💻 **GitHub:** [@fakesurafel](https://github.com/fakesurafel)
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=fakesurafel&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views" />
+
+**Thanks for visiting my profile!** ⭐
+
+</div>
