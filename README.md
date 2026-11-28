@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coder-banner.svg?v=2" alt="Surafel — Build, Learn, Create" width="100%" />
+<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/profile-banner.svg" alt="Surafel — Build, Learn, Create" width="100%" />
 
 ### First-Year University Student · Software Developer · Lifelong Learner
 
