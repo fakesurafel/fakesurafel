@@ -41,16 +41,19 @@ I'm a first-year university student building a strong foundation in computer sci
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fakesurafel&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=bc8cff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+<p>Explore my projects and contribution history.</p>
+
+<a href="https://github.com/fakesurafel?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My_Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
+</a>
+<a href="https://github.com/users/fakesurafel/contributions">
+  <img src="https://img.shields.io/badge/View-Contribution_History-161b22?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history" />
+</a>
 
 <br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakesurafel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" width="49%" />
-
 <br />
 
-<img src="https://streak-stats.demolab.com?user=fakesurafel&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />
+<img src="https://github-readme-stats.vercel.app/api?username=fakesurafel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" width="70%" />
 
 </div>
 
