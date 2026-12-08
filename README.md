@@ -4,24 +4,18 @@
 
 ### First-Year University Student · Software Developer · Lifelong Learner
 
-<a href="mailto:fakesurafel@gmail.com">
-  <img src="https://img.shields.io/badge/Email-fakesurafel%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://instagram.com/surafel_as">
-  <img src="https://img.shields.io/badge/Instagram-%40surafel_as-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
+[✉️ email](mailto:fakesurafel@gmail.com) · [📷 instagram](https://instagram.com/surafel_as)
 
 </div>
 
-## About Me
+## about me
 
-I'm a first-year university student building a strong foundation in computer science and software engineering. I enjoy turning ideas into practical projects, learning by doing, and continuously improving my understanding of modern technologies.
+i'm learning how to build things with code. right now, i'm practicing python, javascript, html, and css. i like making small projects, learning from mistakes, and getting a little better each time.
 
-- 🎓 **Education:** First-year university student
-- 💻 **Focus:** Software development and web technologies
-- 🌱 **Currently learning:** Python, JavaScript, HTML, CSS, and data structures
-- 🎯 **Goals:** Build meaningful projects, strengthen core programming skills, and contribute to open-source
-- 🧰 **Daily editor:** Visual Studio Code
+- 🎓 i'm a first-year university student
+- 💻 i'm interested in software and web development
+- 🌱 i'm learning python, javascript, html, and css
+- 🧰 i use vs code for my projects
 
 ## Tech Stack
 
