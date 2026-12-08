@@ -4,7 +4,12 @@
 
 ### First-Year University Student · Software Developer · Lifelong Learner
 
-[✉️ email](mailto:fakesurafel@gmail.com) · [📷 instagram](https://instagram.com/surafel_as)
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><sub>01 / DIRECT LINE</sub><br /><br /><a href="mailto:fakesurafel@gmail.com"><strong>✉️ SEND A NOTE ↗</strong></a><br /><sub>email · always open to a good conversation</sub></td>
+    <td align="center" width="50%"><sub>02 / SOCIAL WINDOW</sub><br /><br /><a href="https://instagram.com/surafel_as"><strong>📷 FIND ME ON INSTAGRAM ↗</strong></a><br /><sub>@surafel_as · snapshots beyond the code</sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -37,9 +42,14 @@ i'm learning how to build things with code. right now, i'm practicing python, ja
 
 <img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coding-rain-studio.svg?v=1" alt="Animated coding workspace: learn, build, and grow" width="100%" />
 
-<p>Follow what I build and explore my real contribution history.</p>
+<p>Pick a path through my GitHub.</p>
 
-[explore my repositories](https://github.com/fakesurafel?tab=repositories) · [view my contribution history](https://github.com/users/fakesurafel/contributions)
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><sub>01 / THE WORKSHOP</sub><br /><br /><a href="https://github.com/fakesurafel?tab=repositories"><strong>🧪 BROWSE THE BUILDS ↗</strong></a><br /><sub>projects, experiments, and ideas in progress</sub></td>
+    <td align="center" width="50%"><sub>02 / THE TRAIL</sub><br /><br /><a href="https://github.com/users/fakesurafel/contributions"><strong>⌁ FOLLOW THE COMMIT TRAIL ↗</strong></a><br /><sub>my contribution history, straight from GitHub</sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -49,14 +59,6 @@ i'm learning how to build things with code. right now, i'm practicing python, ja
 - Building complete, user-friendly applications
 - Learning industry-standard development tools and workflows
 - Collaborating with developers and contributing to open-source projects
-
-## Let's Connect
-
-I'm always open to learning opportunities, collaboration, and discussions about software development.
-
-- 📧 **Email:** [fakesurafel@gmail.com](mailto:fakesurafel@gmail.com)
-- 📸 **Instagram:** [@surafel_as](https://instagram.com/surafel_as)
-- 💻 **GitHub:** [@fakesurafel](https://github.com/fakesurafel)
 
 <div align="center">
 
