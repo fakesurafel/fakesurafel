@@ -60,6 +60,23 @@ i'm learning how to build things with code. right now, i'm practicing python, ja
 - Learning industry-standard development tools and workflows
 - Collaborating with developers and contributing to open-source projects
 
+## the build loop
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><sub>01 / LEARN</sub><br /><br /><strong>find a new idea</strong></td>
+    <td align="center" width="25%"><sub>02 / BUILD</sub><br /><br /><strong>turn it into a project</strong></td>
+    <td align="center" width="25%"><sub>03 / IMPROVE</sub><br /><br /><strong>test it, fix it, learn</strong></td>
+    <td align="center" width="25%"><sub>04 / SHARE</sub><br /><br /><strong>show the progress</strong></td>
+  </tr>
+</table>
+
+<div align="center">
+
+<sub>small steps. real progress. always another idea to try.</sub>
+
+</div>
+
 <div align="center">
 
 **Thanks for visiting my profile!** ⭐
