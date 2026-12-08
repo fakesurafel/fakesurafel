@@ -4,7 +4,7 @@
 
 ### First-Year University Student · Software Developer · Lifelong Learner
 
-[✉️ email](mailto:fakesurafel@gmail.com) · [📷 instagram](https://instagram.com/surafel_as)
+[email](mailto:fakesurafel@gmail.com) · [instagram](https://instagram.com/surafel_as)
 
 </div>
 
@@ -12,10 +12,10 @@
 
 i'm learning how to build things with code. right now, i'm practicing python, javascript, html, and css. i like making small projects, learning from mistakes, and getting a little better each time.
 
-- 🎓 i'm a first-year university student
-- 💻 i'm interested in software and web development
-- 🌱 i'm learning python, javascript, html, and css
-- 🧰 i use vs code for my projects
+- i'm a first-year university student
+- i'm interested in software and web development
+- i'm learning python, javascript, html, and css
+- i use vs code for my projects
 
 ## Tech Stack
 
@@ -39,12 +39,7 @@ i'm learning how to build things with code. right now, i'm practicing python, ja
 
 <p>Follow what I build and explore my real contribution history.</p>
 
-<a href="https://github.com/fakesurafel?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-My_Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-</a>
-<a href="https://github.com/users/fakesurafel/contributions">
-  <img src="https://img.shields.io/badge/View-Contribution_History-161b22?style=for-the-badge&logo=github&logoColor=white" alt="View contribution history" />
-</a>
+[explore my repositories](https://github.com/fakesurafel?tab=repositories) · [view my contribution history](https://github.com/users/fakesurafel/contributions)
 
 </div>
 
@@ -59,12 +54,12 @@ i'm learning how to build things with code. right now, i'm practicing python, ja
 
 I'm always open to learning opportunities, collaboration, and discussions about software development.
 
-- 📧 **Email:** [fakesurafel@gmail.com](mailto:fakesurafel@gmail.com)
-- 📸 **Instagram:** [@surafel_as](https://instagram.com/surafel_as)
-- 💻 **GitHub:** [@fakesurafel](https://github.com/fakesurafel)
+- **Email:** [fakesurafel@gmail.com](mailto:fakesurafel@gmail.com)
+- **Instagram:** [@surafel_as](https://instagram.com/surafel_as)
+- **GitHub:** [@fakesurafel](https://github.com/fakesurafel)
 
 <div align="center">
 
-**Thanks for visiting my profile!** ⭐
+**Thanks for visiting my profile!**
 
 </div>
