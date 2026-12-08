@@ -40,9 +40,9 @@ i'm learning how to build things with code. right now, i'm practicing python, ja
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/coding-rain-studio.svg?v=1" alt="Animated coding workspace: learn, build, and grow" width="100%" />
+<img src="https://raw.githubusercontent.com/fakesurafel/fakesurafel/main/assets/contribution-calendar.svg?v=1" alt="A year of GitHub contributions, shown as a day-by-day heatmap" width="100%" />
 
-<p>Pick a path through my GitHub.</p>
+<p>Each square is a day. Brighter squares mean more contributions.</p>
 
 <table align="center">
   <tr>
